@@ -1,8 +1,3 @@
-## Database Schema Design
-
-![AirBnB Database Schema](airbnb-database-schema.png)
-Link: https://dbdiagram.io/d/640187cc296d97641d851f6b
-
 ## Users
 
 * Returns the information about the current user that is logged in.
