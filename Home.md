@@ -1,1 +1,1 @@
-Welcome to the airbnb-clone-express wiki!
+An AirBnB clone where users can add spots to their profile, book other spots, and post ratings and reviews.
